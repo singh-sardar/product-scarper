@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 deumidificatori e condizionatori portatili</title>
+<link rel="stylesheet" href="../shared/dashboard.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Top 10 deumidificatori e condizionatori portatili</h1>
+    <p>Intorno ai 100 €, per una stanza di circa 15-25 m². I deumidificatori seri partono da circa 80 € e arrivano a 100-115 € per i più capienti. Un vero condizionatore portatile nuovo e disponibile qui costa almeno 209 €, il doppio: per questo sono in fondo alla lista. Clicca un modello per vedere le caratteristiche e il negozio più economico.</p>
+    <p>Dati aggiornati al <strong id="updated"></strong>.</p>
+  </header>
+
+  <main id="app"></main>
+
+  <footer>
+    <p><strong>Come leggere i prezzi.</strong> I prezzi sono quelli letti il 29 novembre 2026 direttamente sulle pagine prodotto di Amazon, Unieuro e MediaWorld. Cambiano spesso (è il periodo del Black Friday): controlla sempre il prezzo sulla pagina del negozio prima di comprare. “Venditore terzo” vuol dire che non vende il negozio ma un venditore esterno.</p>
+    <p><strong>Litri al giorno.</strong> La capacità dichiarata dai deumidificatori è il massimo, misurato in condizioni calde e umide (circa 30 °C e 80 % di umidità): in una casa normale si ottiene meno. Come regola, 10-12 l bastano per 15-20 m², 16-20 l per stanze più grandi o molto umide. Per i condizionatori la scheda non dà una capacità comparabile, quindi qui scrivo “n.d.”.</p>
+    <p><strong>Prima di comprare.</strong> Un condizionatore portatile ha un tubo da far uscire da una finestra (il kit è di solito incluso) e pesa quasi 20 kg. Un deumidificatore si svuota a mano oppure si collega a un tubo di scarico se il modello lo prevede. Rumore e consumi: controllali nelle schede, non sempre sono indicati.</p>
+    <p><strong>Cosa non so.</strong> Ho tenuto solo prodotti nuovi e disponibili; ho scartato le offerte “Seconda mano”. Non ho trovato condizionatori portatili sotto i 200 € con una valutazione affidabile. Nessuna recensione dei deumidificatori Electroline, Irradio, Ariston Evo 12 e Comfee CF-DEHU-12: voto “n.d.”.</p>
+  </footer>
+</div>
+
+<script>
+  var CONFIG = {"noun": "apparecchi", "one": "un apparecchio", "budget": 100, "filters": [150, 100], "columns": [["Tipo", "tipo"], ["Deumidifica", "litri"]], "best": {"key": "litri", "higher": true, "text": "la capacità di deumidificazione più alta"}, "stores": "any"};
+
+  var W = [
+    {
+      id: "dem202e", photo: "https://www.unieuro.it/medias/sys_master/root/hcf/hf9/50455232806942/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7d342bc4c89a282bb4f79edee4ed55aa-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Deumidificatori/DEM202E-pidELNDEM202E",
+      rank: 1, name: "Electroline Deumidificatore 20L/24h (DEM202E)", brand: "Electroline", year: null, month: null,
+      short: {"tipo": "Deumidificatore", "litri": "20 l/giorno"},
+      specs: [["Capacità", "20 l/24h dichiarati (massimo)"], ["Serbatoio", "6,5 l, rimovibile"], ["Rumore", "48 dB"], ["Flusso d’aria", "195 m³/h, 2 velocità"], ["Refrigerante", "R290"], ["Comandi", "Display LED, timer 24 h, filtro lavabile"], ["Peso", "14 kg"], ["Valutazione", "n.d."]],
+      verdict: "Il più potente nel budget: 20 l al giorno dichiarati a 99,99 € e un serbatoio da 6,5 l che si svuota di rado. È il più adatto a stanze grandi o umide; fa più rumore degli altri (48 dB) e pesa 14 kg.",
+      pros: ["20 l/giorno e serbatoio da 6,5 l a 99,99 €", "Adatto a stanze di 20-25 m² o a ambienti molto umidi", "Display, timer 24 h e filtro lavabile"],
+      cons: ["48 dB: il più rumoroso della lista", "14 kg, ingombrante", "I 20 l sono il massimo dichiarato, in condizioni di prova calde e umide", "Nessuna recensione letta"],
+      offers: [
+        { store: "Unieuro", price: 99.99, fresh: true, url: "https://www.unieuro.it/online/Deumidificatori/DEM202E-pidELNDEM202E", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina Unieuro (venduto da Unieuro, disponibile)." }
+      ]
+    },
+    {
+      id: "baltic16", photo: "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188037898/fee_786_587_png", photoSrc: "https://www.mediaworld.it/it/product/_irradio-belair-baltic-16lt-449409.html",
+      rank: 2, name: "Irradio Belair Baltic 16 L", brand: "Irradio", year: null, month: null,
+      short: {"tipo": "Deumidificatore", "litri": "16 l/giorno"},
+      specs: [["Capacità", "16 l/24h"], ["Serbatoio", "3 l"], ["Potenza massima", "220 W"], ["Flusso d’aria", "140 m³/h, 3 livelli"], ["Scarico", "Tubo di scarico continuo"], ["Comandi", "Timer 24 h, controllo da remoto (app)"], ["Peso", "11,5 kg"], ["Refrigerante", "R290"], ["Valutazione", "n.d."]],
+      verdict: "Un buon equilibrio: 16 l al giorno, scarico continuo con tubo (non devi svuotare il serbatoio) e controllo da app, a 114,99 €, poco sopra i 100 €.",
+      pros: ["16 l/giorno, adatto a 20-25 m²", "Scarico continuo con tubo", "Controllo da remoto e timer 24 h"],
+      cons: ["114,99 €, un po’ sopra i 100 €", "Rumore non indicato dalla scheda", "Marchio meno noto, nessuna recensione letta"],
+      offers: [
+        { store: "MediaWorld", price: 114.99, fresh: true, url: "https://www.mediaworld.it/it/product/_irradio-belair-baltic-16lt-449409.html", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina MediaWorld (venduto da MediaWorld, disponibile)." }
+      ]
+    },
+    {
+      id: "deosevo12", photo: "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179901309/fee_786_587_png", photoSrc: "https://www.mediaworld.it/it/product/_ariston-deos-evo-12-590467.html",
+      rank: 3, name: "Ariston Deos Evo 12", brand: "Ariston", year: null, month: null,
+      short: {"tipo": "Deumidificatore", "litri": "12 l/giorno"},
+      specs: [["Capacità", "12 l/24h"], ["Serbatoio", "1,85 l"], ["Potenza massima", "250 W"], ["Flusso d’aria", "120 m³/h"], ["Scarico", "Tubo di scarico: no"], ["Comandi", "Timer"], ["Peso", "12 kg"], ["Valutazione", "n.d."]],
+      verdict: "Marchio noto e 12 l al giorno a 99,90 € (listino 149 €): giusto per una stanza fino a circa 20 m², ma il serbatoio piccolo va svuotato spesso.",
+      pros: ["99,90 €, nel budget", "Marchio noto, 12 l/giorno", "Consumo massimo 250 W"],
+      cons: ["Serbatoio da 1,85 l da svuotare spesso", "Nessun attacco per tubo di scarico", "Rumore non indicato dalla scheda"],
+      offers: [
+        { store: "MediaWorld", price: 99.9, fresh: true, url: "https://www.mediaworld.it/it/product/_ariston-deos-evo-12-590467.html", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina MediaWorld (venduto da MediaWorld, disponibile). Prezzo di listino indicato 149 €." }
+      ]
+    },
+    {
+      id: "dem125e", photo: "https://www.unieuro.it/medias/sys_master/root/heb/h3d/49733389058078/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-70516dc73a68e6ef9c75927e0266e77a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Deumidificatori/DEM125E-pidELNDEM125E",
+      rank: 4, name: "Electroline DEM125E 12 L", brand: "Electroline", year: null, month: null,
+      short: {"tipo": "Deumidificatore", "litri": "12 l/giorno"},
+      specs: [["Capacità", "12 l/24h dichiarati (massimo)"], ["Serbatoio", "2,1 l"], ["Rumore", "36 dB"], ["Potenza", "180 W"], ["Flusso d’aria", "100 m³/h"], ["Scarico", "Scarico condensa integrato"], ["Comandi", "Display LED, timer 24 h, blocco bambini, spegnimento automatico"], ["Peso", "9 kg"], ["Valutazione", "n.d."]],
+      verdict: "Il più silenzioso della lista (36 dB) e con scarico per la condensa: ideale per la camera da letto, a 109 €.",
+      pros: ["36 dB, il più silenzioso", "Solo 180 W e 9 kg, leggero", "Scarico condensa e spegnimento automatico"],
+      cons: ["109 €, poco sopra i 100 €", "Serbatoio da 2,1 l", "Nessuna recensione letta"],
+      offers: [
+        { store: "Unieuro", price: 109, fresh: true, url: "https://www.unieuro.it/online/Deumidificatori/DEM125E-pidELNDEM125E", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina Unieuro (venduto da Unieuro, disponibile)." }
+      ]
+    },
+    {
+      id: "cfdehu12", photo: "https://www.unieuro.it/medias/sys_master/root/h41/h5c/50401986543646/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-90fc9122c06f8c71b7ea5d55f91b7501-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Deumidificatori/CF-DEHU-12-pidMIDCFDEHU12",
+      rank: 5, name: "Comfee CF-DEHU-12", brand: "Comfee", year: null, month: null,
+      short: {"tipo": "Deumidificatore", "litri": "12 l/giorno"},
+      specs: [["Capacità", "12 l/24h dichiarati (massimo)"], ["Serbatoio", "2 l"], ["Rumore", "45,5 dB"], ["Potenza", "250 W"], ["Flusso d’aria", "118 m³/h"], ["Umidità di lavoro", "35-85 %"], ["Antigelo", "Sì"], ["Peso", "11,5 kg"], ["Valutazione", "n.d."]],
+      verdict: "Marchio affidabile e 12 l al giorno a 99,50 €, nel budget (listino 149,99 €): compatto e con antigelo, ma né il più silenzioso né il più capiente.",
+      pros: ["99,50 €, nel budget", "Antigelo e display", "Marchio noto"],
+      cons: ["45,5 dB, più rumoroso di Electroline DEM125E", "Serbatoio da 2 l", "Nessuna recensione letta"],
+      offers: [
+        { store: "Unieuro", price: 99.5, fresh: true, url: "https://www.unieuro.it/online/Deumidificatori/CF-DEHU-12-pidMIDCFDEHU12", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina Unieuro (venduto da Unieuro, disponibile). Listino 149,99 €." }
+      ]
+    },
+    {
+      id: "bekobdp010", photo: "https://m.media-amazon.com/images/I/51gYUfhc9NL._AC_SL1500_.jpg", photoSrc: "https://www.amazon.it/dp/B0CNDHRSNG",
+      rank: 6, name: "Beko BDP010 10 L", brand: "Beko", year: null, month: null,
+      short: {"tipo": "Deumidificatore", "litri": "10 l/giorno"},
+      specs: [["Capacità", "10 l/24h (Amazon); 9,5 l/24h (Unieuro)"], ["Serbatoio", "2,2 l"], ["Rumore", "39 dB (Amazon); 56 dB (Unieuro)"], ["Potenza", "265 W"], ["Scarico", "Scarico continuo con tubo"], ["Comandi", "Display LED, timer 24 h, 3 velocità"], ["Peso", "10 kg"], ["Valutazione", "4,2 su 5 (738 voti)"]],
+      verdict: "Il più economico affidabile (79,99 €) e il più recensito, ma 10 l al giorno bastano solo per una stanza fino a 15-20 m². Il rumore è indicato in modo diverso dai due negozi (39 contro 56 dB): verificalo.",
+      pros: ["79,99 €, il più economico", "4,2 su 5 con 738 recensioni", "Scarico continuo con tubo"],
+      cons: ["Capacità bassa: 10 l/giorno (9,5 l secondo Unieuro)", "Rumore incerto: 39 o 56 dB a seconda della scheda"],
+      offers: [
+        { store: "Amazon", price: 79.99, fresh: true, url: "https://www.amazon.it/dp/B0CNDHRSNG", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026, venduto e spedito da Amazon." },
+        { store: "Unieuro", price: 79.99, fresh: true, url: "https://www.unieuro.it/online/Deumidificatori/BDP010-pidBKOBDP010", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina Unieuro (venduto da Unieuro, disponibile)." }
+      ]
+    },
+    {
+      id: "deosevo10", photo: "https://m.media-amazon.com/images/I/61j529lOWJL._AC_SL1500_.jpg", photoSrc: "https://www.amazon.it/dp/B0D9KKXDZK",
+      rank: 7, name: "Ariston Deos Evo 10", brand: "Ariston", year: null, month: null,
+      short: {"tipo": "Deumidificatore", "litri": "10 l/giorno"},
+      specs: [["Capacità", "10 l/giorno (Amazon); 5 l/24h (Unieuro)"], ["Serbatoio", "1,85 l, spegnimento a serbatoio pieno"], ["Rumore", "39-43 dB"], ["Potenza massima", "210 W"], ["Stanza", "Fino a 30 m² (Amazon)"], ["Comandi", "Modalità Smart, Continua, Asciugatura, timer"], ["Peso", "12 kg"], ["Valutazione", "4,2 su 5 (182 voti)"]],
+      verdict: "Silenzioso e a basso consumo (210 W), a 85,46 €. Attenzione: i negozi indicano capacità diverse (10 l su Amazon, 5 l su Unieuro, probabilmente condizioni di prova diverse): più adatto a una stanza piccola.",
+      pros: ["85,46 €", "39-43 dB, silenzioso", "Modalità asciugatura biancheria"],
+      cons: ["Capacità incerta: 10 o 5 l secondo la scheda", "Serbatoio da 1,85 l"],
+      offers: [
+        { store: "Amazon", price: 85.46, fresh: true, url: "https://www.amazon.it/dp/B0D9KKXDZK", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026, venduto e spedito da Amazon." },
+        { store: "Unieuro", price: 94.96, fresh: true, url: "https://www.unieuro.it/online/Deumidificatori/Deumidificatore-portatile-da-10-litri-pidARNDEOSEVO10", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina Unieuro (venduto da Unieuro, disponibile)." }
+      ]
+    },
+    {
+      id: "cecotec7100", photo: "https://m.media-amazon.com/images/I/71yLX8e86jL._AC_SL1500_.jpg", photoSrc: "https://www.amazon.it/dp/B0BPZHKY25",
+      rank: 8, name: "Cecotec ForceClima 7100 Soundless", brand: "Cecotec", year: null, month: null,
+      short: {"tipo": "Condizionatore", "litri": "n.d."},
+      specs: [["Potenza", "7000 BTU, 785 W di raffreddamento"], ["Stanza", "Fino a 20 m²"], ["Funzioni", "Raffreddamento, deumidificazione, ventilazione, notturna; 2 velocità"], ["Refrigerante", "R-290"], ["Installazione", "Tubo e kit finestra inclusi; scarico condensa con tubo"], ["Comandi", "Display LED, telecomando"], ["Peso", "19,1 kg, ruote e maniglie"], ["Valutazione", "3,9 su 5 (2.562 voti)"]],
+      verdict: "L’unico vero condizionatore portatile nuovo e disponibile che ho trovato sotto i 210 €: 209 €, cioè il doppio del tuo budget. Ha 2.562 recensioni ma la valutazione è media (3,9).",
+      pros: ["209 €, il più economico in vendita ora", "7000 BTU per stanze fino a 20 m²", "Kit finestra incluso, anche deumidifica"],
+      cons: ["Il doppio del budget di 100 €", "Valutazione 3,9 su 5", "Rumore non indicato dalla scheda", "Serve far passare il tubo da una finestra"],
+      offers: [
+        { store: "Amazon", price: 209, fresh: true, url: "https://www.amazon.it/dp/B0BPZHKY25", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026, venduto e spedito da Cecotec Italy." },
+        { store: "MediaWorld", price: 209, fresh: true, url: "https://www.mediaworld.it/it/product/_condizionatore-portatile-cecotec-forceclima-7100-soundless-105372690.html", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 sulla pagina MediaWorld, venduto dal negozio Cecotec Official Store (venditore terzo), disponibile." }
+      ]
+    },
+    {
+      id: "cecotec9550", photo: "https://m.media-amazon.com/images/I/61IRFo7a5YL._AC_SL1500_.jpg", photoSrc: "https://www.amazon.it/dp/B0CV7SFLM3",
+      rank: 9, name: "Cecotec ForceClima 9550 Style Heating Connected", brand: "Cecotec", year: null, month: null,
+      short: {"tipo": "Condizionatore", "litri": "n.d."},
+      specs: [["Potenza", "9000 BTU"], ["Stanza", "Copertura 16 m² (dal titolo)"], ["Funzioni", "Raffreddamento, riscaldamento, deumidificazione; 5 modalità"], ["Comandi", "Tattile, telecomando, connessione WiFi (Connected)"], ["Peso", "n.d."], ["Valutazione", "3,7 su 5 (242 voti)"]],
+      verdict: "Fa anche caldo e si controlla con il telefono, ma costa 302,99 € (tre volte il tuo budget): ha senso solo se vuoi un unico apparecchio per tutto l’anno.",
+      pros: ["Raffredda e riscalda", "Tattile e connesso", "Deumidifica"],
+      cons: ["302,99 €, tre volte il budget", "Copertura di soli 16 m² dal titolo", "Venditore terzo (TradeINN)", "Valutazione 3,7 su 5"],
+      offers: [
+        { store: "Amazon", price: 302.99, fresh: true, url: "https://www.amazon.it/dp/B0CV7SFLM3", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026, venduto e spedito da TradeINN (venditore terzo), spedizione in 6-7 giorni." }
+      ]
+    },
+    {
+      id: "cecotec7400", photo: "https://m.media-amazon.com/images/I/71KnGgmrkeL._AC_SL1500_.jpg", photoSrc: "https://www.amazon.it/dp/B0BPZCR4RN",
+      rank: 10, name: "Cecotec ForceClima 7400 Soundless Touch", brand: "Cecotec", year: null, month: null,
+      short: {"tipo": "Condizionatore", "litri": "n.d."},
+      specs: [["Potenza", "7000 BTU"], ["Stanza", "Fino a 20 m²"], ["Funzioni", "4 modalità, 2 velocità"], ["Refrigerante", "R-290"], ["Comandi", "Pannello tattile in alto, schermo LED, telecomando"], ["Installazione", "Kit finestra incluso; scarico condensa con tubo"], ["Disponibilità", "Spedizione in 1-3 mesi"], ["Valutazione", "3,8 su 5 (497 voti)"]],
+      verdict: "Come il 7100 ma con pannello tattile a 236,05 €: oggi però Amazon lo spedisce in 1-3 mesi, quindi non è comprabile subito.",
+      pros: ["Pannello tattile", "7000 BTU per stanze fino a 20 m²", "Kit finestra incluso"],
+      cons: ["Spedizione in 1-3 mesi", "236,05 €, più del doppio del budget", "Valutazione 3,8 su 5"],
+      offers: [
+        { store: "Amazon", price: 236.05, fresh: false, url: "https://www.amazon.it/dp/B0BPZCR4RN", note: "Pagina del prodotto, prezzo letto il 29 novembre 2026 ma l’articolo si spedisce in 1-3 mesi: non lo conto come prezzo disponibile." }
+      ]
+    }
+  ];
+
+  // Galleria completa della pagina del negozio (la prima è la foto principale).
+  var GALLERY = {
+    dem202e: [
+      "https://www.unieuro.it/medias/sys_master/root/hcf/hf9/50455232806942/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7d342bc4c89a282bb4f79edee4ed55aa-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hff/hc8/50453707784222/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-43b3b25891fdbeda40341606d1363460-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h53/h2a/50453635039262/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-229354fabe7880bee2aeb6974e73d69f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h48/h24/50453784133662/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-4cc7e4947374153b42baabf9137005ae-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h64/h22/50453457272862/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-d65af4e585692a688a2cd19cf8ef396f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    baltic16: [
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_188037898/fee_786_587_png",
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156493479/fee_786_587_png",
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156493480/fee_786_587_png",
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_156493481/fee_786_587_png"
+    ],
+    deosevo12: [
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179901309/fee_786_587_png",
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179901310/fee_786_587_png",
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_179901311/fee_786_587_png",
+      "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MMS_180412921/fee_786_587_png"
+    ],
+    dem125e: [
+      "https://www.unieuro.it/medias/sys_master/root/heb/h3d/49733389058078/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-70516dc73a68e6ef9c75927e0266e77a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h70/hb7/49733452070942/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-0e167eefb0d7aa21ed52f7a82255afcc-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb1/h7a/49733471862814/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-401a5190a497d3cd466244f10b9f590f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha1/h69/49733465243678/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-49156bd842d7522d217418126b101574-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he0/h43/49733640290334/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-cccf7e2742ed571d8b865f68ff6e755f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    cfdehu12: [
+      "https://www.unieuro.it/medias/sys_master/root/h41/h5c/50401986543646/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-90fc9122c06f8c71b7ea5d55f91b7501-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    bekobdp010: [
+      "https://m.media-amazon.com/images/I/51gYUfhc9NL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61fKCJPeKqL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61X+-DrWoRL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51O6ogFRO9L._AC_SL1500_.jpg"
+    ],
+    deosevo10: [
+      "https://m.media-amazon.com/images/I/61j529lOWJL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81JPIPO5E9L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/81QdvFp+3gL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71G7WwzvanL._AC_SL1500_.jpg"
+    ],
+    cecotec7100: [
+      "https://m.media-amazon.com/images/I/71yLX8e86jL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/618l83ht3OL._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/51wPpbvL3-L._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/51S0NO8XoSL._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/51e32HRYfHL._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/619Q-oEausL._AC_SL1000_.jpg"
+    ],
+    cecotec9550: [
+      "https://m.media-amazon.com/images/I/61IRFo7a5YL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/61Mfzym6t3L._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/612DsbelV7L._AC_SL1200_.jpg",
+      "https://m.media-amazon.com/images/I/81JRko5oUQL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91UuGIHOLhL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/914tsiyeFLL._AC_SL1500_.jpg"
+    ],
+    cecotec7400: [
+      "https://m.media-amazon.com/images/I/71KnGgmrkeL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/91WhMmyvnRL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/51xhecdg5tL._AC_SL1000_.jpg",
+      "https://m.media-amazon.com/images/I/41rNqCtLJTL._AC_SL1000_.jpg"
+    ]
+  };
+
+  // Prezzo più basso verificato per giorno (scripts/storico.py).
+  var HISTORY = {
+    dem202e: [["2026-11-29", 99.99]],
+    baltic16: [["2026-11-29", 114.99]],
+    deosevo12: [["2026-11-29", 99.90]],
+    dem125e: [["2026-11-29", 109.00]],
+    cfdehu12: [["2026-11-29", 99.50]],
+    bekobdp010: [["2026-11-29", 79.99]],
+    deosevo10: [["2026-11-29", 85.46]],
+    cecotec7100: [["2026-11-29", 209.00]],
+    cecotec9550: [["2026-11-29", 302.99]],
+    cecotec7400: []
+  };
+
+  // Da cambiare a ogni aggiornamento dei dati.
+  var UPDATED = "29 novembre 2026";
+</script>
+<script src="../shared/dashboard.js"></script>
+</body>
+</html>

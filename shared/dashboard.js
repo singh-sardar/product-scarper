@@ -9,7 +9,7 @@
 (function () {
   function buildNav() {
     // Schede in cima a ogni ricerca: per una nuova categoria aggiungi qui [cartella, etichetta].
-    var CATS = [["asciugatrici", "Asciugatrici"], ["robot-lavapavimenti", "Robot lavapavimenti"], ["smartwatch-donna", "Smartwatch donna"], ["termostato", "Termostato smart"]];
+    var CATS = [["asciugatrici", "Asciugatrici"], ["robot-lavapavimenti", "Robot lavapavimenti"], ["smartwatch-donna", "Smartwatch donna"], ["termostato", "Termostato smart"], ["deumidificatore-clima", "Deumidificatore/clima"]];
     // Ricerche concluse: restano consultabili dalla scheda Archivio (elenco in archivio/index.html).
     var ARCHIVED = ["orologi-donna", "orologi"];
     var nav = document.createElement("nav");
