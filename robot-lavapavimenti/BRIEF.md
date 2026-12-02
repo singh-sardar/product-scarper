@@ -7,6 +7,11 @@
   (i modelli che superano ostacoli arrivano a 4–6 cm e costano 500 €+), quindi si sposta a mano. Priorità: 1) **aspirazione alta**;
   2) **lavaggio anche leggero** (panno manuale va bene); 3) **mappe multipiano** e peso/dimensioni contenuti per portarlo. Il lavaggio automatico
   dei panni nella base non è più prioritario. Budget invariato (~150 €). Ordina per aspirazione + lavaggio + mappe, non per base.
+- **Aggiornamento 02/12/2026 (priorità attuali):** il **budget (~150 €) conta più di tutto**. Dentro il budget: 1) **aspirazione massima** (Pa);
+  2) **batteria il più lunga possibile** (minuti di autonomia, colonna "Autonomia"); 3) **base** che svuota la polvere e, meglio ancora, gestisce l'acqua:
+  è un "in più", non un requisito (una base tutto-in-uno sotto i 200 € con ritiro a Vicenza quasi non esiste). Lavaggio anche leggero.
+  Al massimo 3 modelli fuori budget (fino a ~300–330 €), solo se molto superiori in aspirazione/autonomia, e dillo nel verdetto.
+  Robot che salgono le scale: il più economico (Dreame Cyber X) costa ~1.199 € e non è nei negozi di Vicenza, quindi esclusi.
 - **Priorità precedenti:** 1) **lavaggio automatico dei panni nella base**; 2) **casa grande / più piani** (mappe multipiano, LiDAR, batteria lunga).
 - **Attenzione:** il lavaggio automatico dei panni intorno ai 150 € è raro. Tieni i migliori veri da ~150 € e al massimo
   3 modelli un po' sopra (fino a ~300 €) che lo hanno, dicendo chiaramente nel verdetto che sono fuori budget.
@@ -17,4 +22,4 @@
   - **Unieuro**: "Scegli il negozio" → CAP `36100` (il campo è un menu: usa `form_input`, poi clicca il suggerimento "Vicenza" e "Imposta CAP") → scegli "Unieuro Torri di Quartesolo" (a ~5 km; vicini anche Altavilla Vicentina, Mason Vicentino, Thiene, Schio, Rosà). Sulla pagina si legge "Ritiro a Unieuro Torri di Quartesolo — Gratuito"; se c'è "Non è possibile ritirare la tua prenotazione in questo punto vendita" non è ritirabile lì (prova Altavilla Vicentina).
   - **Euronics**: sulla pagina prodotto "Cambia negozio" / "Trova negozio" → città `Vicenza`, Invio. Elenco con distanza e "Ritiro in negozio tra N giorni". Il punto più vicino col prodotto era Zurlo (Cittadella, 23,6 km); Euronics Bruno Vicenza (Centro Palladio) spesso non ha il prodotto. Oltre ~25 km non conta. Il prezzo in negozio può differire da quello online: scrivilo nella nota.
   - Non accettare cookie oltre lo stretto necessario ("Consenti solo cookie tecnici" / "Rifiuta tutti").
-- **Colonne:** Aspirazione, Lavaggio. Nel confronto vince l'aspirazione più alta.
+- **Colonne:** Aspirazione, Autonomia, Lavaggio. Nel confronto vince l'aspirazione più alta.
