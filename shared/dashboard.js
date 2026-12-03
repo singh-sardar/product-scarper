@@ -9,9 +9,9 @@
 (function () {
   function buildNav() {
     // Schede in cima a ogni ricerca: per una nuova categoria aggiungi qui [cartella, etichetta].
-    var CATS = [["asciugatrici", "Asciugatrici"], ["robot-lavapavimenti", "Robot lavapavimenti"], ["smartwatch-donna", "Smartwatch donna"], ["termostato", "Termostato smart"], ["deumidificatore-clima", "Deumidificatore/clima"]];
+    var CATS = [["asciugatrici", "Asciugatrici"], ["robot-lavapavimenti", "Robot lavapavimenti"], ["smartwatch-donna", "Smartwatch donna"], ["termostato", "Termostato smart"]];
     // Ricerche concluse: restano consultabili dalla scheda Archivio (elenco in archivio/index.html).
-    var ARCHIVED = ["orologi-donna", "orologi"];
+    var ARCHIVED = ["orologi-donna", "orologi", "deumidificatore-clima"];
     var nav = document.createElement("nav");
     nav.className = "tabs"; nav.setAttribute("aria-label", "Ricerche");
     CATS.concat([["archivio", "Archivio"]]).forEach(function (c) {
