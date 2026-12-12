@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 telefoni Android sui 200 €</title>
+<link rel="stylesheet" href="../shared/dashboard.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Top 10 telefoni Android sui 200 €</h1>
+    <p>Smartphone Android nuovi, con garanzia italiana, intorno ai 200 €, confrontati su Unieuro, MediaWorld, Trony, Euronics ed Expert. Clicca un modello per vedere le caratteristiche e il negozio più economico.</p>
+    <p>Dati aggiornati al <strong id="updated"></strong>.</p>
+  </header>
+
+  <main id="app"></main>
+
+  <footer>
+    <p><strong>Come leggere i prezzi.</strong> I prezzi sono quelli letti il 12 dicembre 2026 direttamente sulle pagine prodotto dei negozi. Cambiano spesso: controlla sempre il prezzo sulla pagina prima di comprare. Il colore e la memoria sono indicati nella nota di ogni offerta; a volte il prezzo vale solo per quel colore.</p>
+    <p><strong>5G e 4G.</strong> A 200 € ci sono pochi 5G davvero buoni. I modelli solo 4G sono segnalati nella colonna “Rete”: li ho tenuti solo quando batteria o schermo sono molto meglio dei 5G dello stesso prezzo.</p>
+    <p><strong>Versioni.</strong> Lo stesso modello ha versioni diverse (4G e 5G, memorie diverse). Qui ho tenuto solo le versioni italiane vendute dai negozi indicati e ho escluso le versioni brandizzate dagli operatori (TIM, Vodafone, Wind Tre) e i venditori esterni del marketplace.</p>
+    <p><strong>Caratteristiche.</strong> Le caratteristiche vengono dalle schede dei negozi e da siti di schede tecniche. Dove le fonti non concordano (per esempio NFC e processore) lo scrivo, oppure metto “n.d.”.</p>
+  </footer>
+</div>
+
+<script>
+  var CONFIG = {"noun": "telefoni", "one": "un telefono", "budget": 200, "filters": [250, 200], "columns": [["Rete", "rete"], ["Memoria", "mem"], ["Batteria", "bat"]], "best": {"key": "bat", "higher": true, "text": "la batteria più grande"}, "stores": "any"};
+
+  var W = [
+    {
+      id: "motog57", photo: "https://www.unieuro.it/medias/sys_master/root/hd1/hd1/65555182911518/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b7278c0f13c72a749c460cdcb4769a68-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/moto-g57-Camera-50MP-Doppia-SIM-Android-16-0-5G-USB-tipo-C-8-GB-256-GB-5200-mAh-Verde-pidMOTG578256GR",
+      rank: 1, name: "Motorola moto g57 5G (8/256 GB)", brand: "Motorola", year: 2025, month: 11,
+      short: {"rete": "5G", "mem": "8/256 GB", "bat": "5200 mAh"},
+      specs: [["Rete", "5G, NFC"], ["Schermo", "6,72\" LCD FHD+, 120 Hz"], ["Processore", "Snapdragon 6s Gen 4"], ["Memoria", "8 GB RAM, 256 GB"], ["Batteria", "5200 mAh, ricarica 30 W"], ["Fotocamera", "50 MP + 8 MP, selfie 8 MP"], ["Software", "Android 16"], ["Aggiornamenti", "n.d."]],
+      verdict: "Il più equilibrato a 200 €: è l'unico con 8 GB di RAM, 256 GB e 5G a 199 € in quattro negozi su cinque. Schermo a 120 Hz e Android 16.",
+      pros: ["8 GB RAM e 256 GB al prezzo di 199 €", "5G e NFC", "Schermo FHD+ a 120 Hz", "Venduto da quattro dei cinque negozi allo stesso prezzo"],
+      cons: ["Batteria 5200 mAh, meno dei modelli da 6000-8000 mAh", "Durata degli aggiornamenti non dichiarata nelle schede", "Su Trony costa 50 € in più"],
+      offers: [
+        { store: "Unieuro", price: 199.9, fresh: true, url: "https://www.unieuro.it/online/Smartphone/moto-g57-Camera-50MP-Doppia-SIM-Android-16-0-5G-USB-tipo-C-8-GB-256-GB-5200-mAh-Verde-pidMOTG578256GR", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore verde, disponibilità limitata (la versione blu è esaurita)." },
+        { store: "Euronics", price: 199, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/motorola---smartphone-moto-g57-pantone-corsair/262001199.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore Pantone Corsair, disponibile." },
+        { store: "MediaWorld", price: 199, fresh: true, url: "https://www.mediaworld.it/it/product/_motorola-moto-g57-8256-256-gb-blu-565705.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore Pantone Corsair, venduto da MediaWorld." },
+        { store: "Expert", price: 199.9, fresh: true, url: "https://www.expert.it/it/it/exp/shop/product/moto-g57-8-256gb-fotocamera-508mpflicker-cam-display-6-72-fhd-120hz-5200m/exp910971", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Disponibile." },
+        { store: "Trony", price: 249, fresh: true, url: "https://www.trony.it/telefonia/motorola-moto-g57-2260001189/", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Prezzo più alto degli altri negozi." }
+      ]
+    },
+    {
+      id: "galaxya175g", photo: "https://www.unieuro.it/medias/sys_master/root/h81/h07/63219103924254/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b4c236330cba2ceb4650f6781dee579b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/A17-5G-pidSAMA175G128B",
+      rank: 4, name: "Samsung Galaxy A17 5G (4/128 GB)", brand: "Samsung", year: 2025, month: 8,
+      short: {"rete": "5G", "mem": "4/128 GB", "bat": "5000 mAh"},
+      specs: [["Rete", "5G, NFC"], ["Schermo", "6,7\" Super AMOLED, 90 Hz"], ["Processore", "Exynos 1330"], ["Memoria", "4 GB RAM, 128 GB (microSD)"], ["Batteria", "5000 mAh, ricarica 25 W"], ["Fotocamera", "50 + 5 + 2 MP"], ["Software", "Android 15, One UI"], ["Aggiornamenti", "6 anni di aggiornamenti Android"], ["Resistenza", "IP54"]],
+      verdict: "Il migliore per durare nel tempo: schermo AMOLED, 6 anni di aggiornamenti e marchio Samsung. Costa circa 10 € più dei 200 € e ha solo 4 GB di RAM.",
+      pros: ["Schermo Super AMOLED", "6 anni di aggiornamenti Android", "IP54 e NFC"],
+      cons: ["Sui 210 €, appena sopra il budget", "4 GB di RAM e 128 GB", "Ricarica lenta (25 W)"],
+      offers: [
+        { store: "MediaWorld", price: 209.99, fresh: true, url: "https://www.mediaworld.it/it/product/_samsung-galaxy-a17-5g-128gb-128-gb-black-498231.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, venduto da MediaWorld." },
+        { store: "Euronics", price: 209, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/samsung---smartphone-galaxy-a17-5g-black/252011029.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "Expert", price: 210.9, fresh: true, url: "https://www.expert.it/it/it/exp/shop/product/galaxy-a17-5g-4128gb-black/exp927102", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "Unieuro", price: 209.9, fresh: false, url: "https://www.unieuro.it/online/Smartphone/A17-5G-pidSAMA175G128B", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Al momento esaurito sul sito." },
+        { store: "Trony", price: 219, fresh: true, url: "https://www.trony.it/telefonia/samsung-galaxy-a17-5g-4-128gb-black-2250011969/", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero." }
+      ]
+    },
+    {
+      id: "realmec1005g", photo: "https://www.unieuro.it/medias/sys_master/root/h3c/h12/65461007155230/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a6ff508761ef296de6d55ec83dbf4b26-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/C100-5G-pidRMEC1005G4128P",
+      rank: 5, name: "realme C100 5G (4/128 GB)", brand: "realme", year: 2026, month: 5,
+      short: {"rete": "5G", "mem": "4/128 GB", "bat": "6600 mAh"},
+      specs: [["Rete", "5G; NFC da verificare (le schede non concordano)"], ["Schermo", "6,8\" IPS HD+, 144 Hz"], ["Processore", "MediaTek Dimensity 6300"], ["Memoria", "4 GB RAM, 128 GB"], ["Batteria", "6600 mAh, ricarica 45 W"], ["Fotocamera", "50 MP, selfie 5 MP"], ["Software", "Android 16"], ["Resistenza", "IP64, test urti MIL-STD 810H"]],
+      verdict: "Il 5G con più batteria sotto i 200 €: 6600 mAh, ricarica a 45 W e prezzo da 188 €. Schermo solo HD+ e NFC da controllare prima di comprare.",
+      pros: ["5G a 188 € da Unieuro", "Batteria 6600 mAh, ricarica 45 W", "Schermo a 144 Hz, IP64"],
+      cons: ["Schermo solo HD+", "4 GB di RAM", "NFC non confermato da tutte le schede"],
+      offers: [
+        { store: "Unieuro", price: 188, fresh: true, url: "https://www.unieuro.it/online/Smartphone/C100-5G-pidRMEC1005G4128P", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4/128 GB viola, disponibile." },
+        { store: "MediaWorld", price: 199.99, fresh: true, url: "https://www.mediaworld.it/it/product/_realme-c100-5g-4128gb-green-128-gb-green-582759.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4/128 GB verde, venduto da MediaWorld." },
+        { store: "Euronics", price: 199.99, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/realme---smartphone-c100-5g-%28128gb-4gb%29-blooming-purple/262004579.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4/128 GB viola, disponibile." },
+        { store: "Expert", price: 205.9, fresh: true, url: "https://www.expert.it/it/it/exp/shop/product/realme-c100-5g-sprouting-green-128gb-4gb/exp917719", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4/128 GB verde, disponibile." },
+        { store: "Trony", price: 229, fresh: true, url: "https://www.trony.it/telefonia/realme-realme-c100-5g-blooming-purple-128gb-4gb-2260004652/", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4/128 GB viola." }
+      ]
+    },
+    {
+      id: "redminote174g", photo: "https://www.unieuro.it/medias/sys_master/root/h09/hc9/64410979860510/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-45562ca8d688a52e193f32edde537481-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/REDMI-Note-17-pidXIARN174G4128",
+      rank: 9, name: "Xiaomi Redmi Note 17 4G (4/128 GB)", brand: "Xiaomi", year: 2026, month: 8,
+      short: {"rete": "4G", "mem": "4/128 GB", "bat": "7700 mAh"},
+      specs: [["Rete", "Solo 4G; NFC n.d."], ["Schermo", "6,99\" AMOLED, 120 Hz (dato della versione 5G, il 4G è quasi uguale)"], ["Processore", "n.d. (le fonti non concordano)"], ["Memoria", "4 GB RAM, 128 GB"], ["Batteria", "7700 mAh, ricarica 45 W"], ["Fotocamera", "50 MP, selfie 16 MP"], ["Software", "HyperOS 3"]],
+      verdict: "Il miglior schermo e la batteria più grande della lista a meno di 190 €, ma è solo 4G: va bene se il 5G non ti serve.",
+      pros: ["Schermo AMOLED a 120 Hz", "Batteria 7700 mAh con ricarica 45 W", "Da 179,99 € su Euronics"],
+      cons: ["Niente 5G", "4 GB di RAM", "Processore e NFC non confermati"],
+      offers: [
+        { store: "Euronics", price: 179.99, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/xiaomi---smartphone-redmi-note-17-4gb-128gb-black/262009526.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "MediaWorld", price: 189, fresh: true, url: "https://www.mediaworld.it/it/product/_xiaomi-redmi-note-17-4128-128-gb-598297.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, venduto da MediaWorld." },
+        { store: "Unieuro", price: 189.99, fresh: true, url: "https://www.unieuro.it/online/Smartphone/REDMI-Note-17-pidXIARN174G4128", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "Expert", price: 199.9, fresh: true, url: "https://www.expert.it/it/it/exp/shop/product/exp929129", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "Trony", price: 219, fresh: true, url: "https://www.trony.it/telefonia/xiaomi-redmi-note-17-black-4g-ram-128g-rom-2260009039/", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero." }
+      ]
+    },
+    {
+      id: "oppoa6x5g", photo: "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw72455945/hi-res/262010342.jpg?sw=1000&q=90&strip=false", photoSrc: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/oppo---smartphone-a6x-5g-6256-black-purple/262010342.html",
+      rank: 6, name: "OPPO A6x 5G (6/256 GB)", brand: "OPPO", year: 2025, month: 12,
+      short: {"rete": "5G", "mem": "6/256 GB", "bat": "6500 mAh"},
+      specs: [["Rete", "5G; NFC n.d."], ["Schermo", "6,75\" LCD HD+, 120 Hz"], ["Processore", "MediaTek Dimensity 6300"], ["Memoria", "6 GB RAM, 256 GB"], ["Batteria", "6500 mAh, ricarica 45 W"], ["Fotocamera", "50 MP, selfie 5 MP"], ["Software", "Android 15"]],
+      verdict: "5G con 6 GB di RAM e 256 GB a 190 €, ma lo trovi solo su Euronics. Schermo HD+ e fotocamera semplice.",
+      pros: ["5G, 6/256 GB a 190 €", "Batteria 6500 mAh, ricarica 45 W"],
+      cons: ["Venduto solo da Euronics tra i cinque negozi", "Schermo HD+", "NFC non confermato"],
+      offers: [
+        { store: "Euronics", price: 190, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/oppo---smartphone-a6x-5g-6256-black-purple/262010342.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero/viola, disponibile." }
+      ]
+    },
+    {
+      id: "tclk705g", photo: "https://www.unieuro.it/medias/sys_master/root/h19/hc5/63514656931870/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6ff8a09f6f4fd9cdbc2860aa3b282b31-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/K70-5G-pidTCLK705G4128",
+      rank: 10, name: "TCL K70 5G (4/128 GB)", brand: "TCL", year: 2026, month: 2,
+      short: {"rete": "5G", "mem": "4/128 GB", "bat": "5200 mAh"},
+      specs: [["Rete", "5G; NFC n.d. (una scheda lo indica)"], ["Schermo", "6,8\" IPS HD+, 120 Hz"], ["Processore", "Snapdragon 4 Gen 2"], ["Memoria", "4 GB RAM, 128 GB"], ["Batteria", "5200 mAh, ricarica 18 W"], ["Software", "Android 16"]],
+      verdict: "Il 5G più economico: 139 € da Unieuro, 60 € sotto il budget. Prestazioni, ricarica (18 W) e schermo da fascia bassa.",
+      pros: ["5G a 139 €", "Schermo a 120 Hz", "Android 16"],
+      cons: ["Ricarica lenta, 18 W", "Schermo solo HD+", "Fotocamere non descritte nelle schede"],
+      offers: [
+        { store: "Unieuro", price: 139, fresh: true, url: "https://www.unieuro.it/online/Smartphone/K70-5G-pidTCLK705G4128B", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4/128 GB, disponibile." },
+        { store: "Euronics", price: 152, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/tcl---smartphone-k70-5g-stardust-blue/262010123.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore Stardust Blue, disponibile." }
+      ]
+    },
+    {
+      id: "honor400smart", photo: "https://www.unieuro.it/medias/sys_master/root/h13/hdb/62951721140254/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-1e9ff0464fc474a15b98d0ce32d76fde-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/400-Smart-pidHORH400SM8256",
+      rank: 8, name: "Honor 400 Smart 4G (8/256 GB)", brand: "Honor", year: 2025, month: 9,
+      short: {"rete": "4G", "mem": "8/256 GB", "bat": "6500 mAh"},
+      specs: [["Rete", "Solo 4G, NFC"], ["Schermo", "6,77\" TFT HD+ (720x1610)"], ["Processore", "Snapdragon 685"], ["Memoria", "8 GB RAM, 256 GB"], ["Batteria", "6500 mAh, ricarica 35 W"], ["Fotocamera", "108 MP, selfie 8 MP"], ["Software", "Android 15, MagicOS 9"], ["Resistenza", "IP54"]],
+      verdict: "Tanta memoria (8/256 GB) e 108 MP a meno di 200 €, ma solo 4G e processore lento: la scelta se vuoi spazio e batteria, non velocità.",
+      pros: ["8 GB RAM, 256 GB a meno di 190 €", "Fotocamera 108 MP", "Batteria 6500 mAh"],
+      cons: ["Niente 5G", "Schermo HD+ e processore lento", "Attenzione: esiste anche una versione 5G con altre specifiche"],
+      offers: [
+        { store: "Unieuro", price: 189.99, fresh: true, url: "https://www.unieuro.it/online/Smartphone/400-Smart-pidHORH400SM8256", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4G 8/256 GB, disponibilità limitata." },
+        { store: "Trony", price: 199, fresh: true, url: "https://www.trony.it/telefonia/honor-honor-400-smart-8-256gb-2260007459/", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Versione 4G 8/256 GB (Snapdragon 685)." }
+      ]
+    },
+    {
+      id: "nothing3alite", photo: "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw4f6e85a7/hi-res/262010398.jpg", photoSrc: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone/nothing---smartphone-nothing-phone-%283a%29-lite-8-256-nero/262010398.html",
+      rank: 3, name: "Nothing Phone (3a) Lite 5G (8/256 GB)", brand: "Nothing", year: 2025, month: 10,
+      short: {"rete": "5G", "mem": "8/256 GB", "bat": "5000 mAh"},
+      specs: [["Rete", "5G, NFC"], ["Schermo", "6,77\" AMOLED Full HD+"], ["Processore", "MediaTek Dimensity 7300 Pro"], ["Memoria", "8 GB RAM, 256 GB"], ["Batteria", "5000 mAh, ricarica 33 W"], ["Fotocamera", "50 MP, selfie 16 MP"], ["Software", "Android 15, Nothing OS 3.2"], ["Aggiornamenti", "n.d."]],
+      verdict: "Il 5G più completo della fascia 250 €: 8/256 GB, AMOLED e Dimensity 7300 Pro a 259 €, ma lo trovi online solo su Euronics e Unieuro.",
+      pros: ["5G con 8 GB di RAM e 256 GB", "Schermo AMOLED, processore veloce", "Design e software pulito"],
+      cons: ["259 €, circa 10 € sopra la fascia 250 €", "Solo Euronics e Unieuro", "Durata degli aggiornamenti non letta nelle schede"],
+      offers: [
+        { store: "Euronics", price: 259, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone/nothing---smartphone-nothing-phone-%283a%29-lite-8-256-nero/262010398.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "Unieuro", price: 259, fresh: false, url: "https://www.unieuro.it/online/Smartphone/3a-Lite-pidNTH3ALITE8256", note: "Prezzo 259 € indicato dal motore di ricerca, la pagina non era leggibile il 12 dicembre 2026: controlla sul sito." }
+      ]
+    },
+    {
+      id: "galaxya275g", photo: "https://www.unieuro.it/medias/sys_master/root/hb0/hc1/62060939411486/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b88beb20870986dd61b31230f9ea4d4b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/GALAXY-A27-5G-pidSAMA275G128",
+      rank: 2, name: "Samsung Galaxy A27 5G (6/128 GB)", brand: "Samsung", year: 2026, month: 6,
+      short: {"rete": "5G", "mem": "6/128 GB", "bat": "5000 mAh"},
+      specs: [["Rete", "5G"], ["Schermo", "6,7\" Super AMOLED, Full HD+, fino a 120 Hz"], ["Processore", "Snapdragon 6 Gen 3"], ["Memoria", "6 GB RAM, 128 GB"], ["Batteria", "5000 mAh, ricarica 25 W (le fonti non concordano)"], ["Fotocamera", "50 MP con stabilizzazione ottica + tripla camera"], ["Software", "Android 16, One UI 8.5"], ["Aggiornamenti", "6 aggiornamenti di Android e 6 anni di patch di sicurezza"]],
+      verdict: "Il migliore della fascia 250 €: schermo Super AMOLED, Snapdragon 6 Gen 3 e 6 anni di aggiornamenti. Costa 250,49 € solo su MediaWorld; negli altri negozi 280-357 €.",
+      pros: ["6 anni di aggiornamenti Android e di sicurezza", "Super AMOLED a 120 Hz, 6 GB di RAM", "Processore più forte dei modelli da 200 €"],
+      cons: ["Solo MediaWorld sotto i 255 €", "Solo 128 GB", "Ricarica lenta"],
+      offers: [
+        { store: "MediaWorld", price: 250.49, fresh: true, url: "https://www.mediaworld.it/it/product/_samsung-galaxy-a27-5g-128gb-128-gb-black-586061.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, venduto da MediaWorld (gli altri colori costano 280-300 €)." },
+        { store: "Euronics", price: 279, fresh: false, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/samsung---smartphone-galaxy-a27-5g-%286gb128gb%29-black/262007194.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, al momento non disponibile online." },
+        { store: "Unieuro", price: 299.9, fresh: true, url: "https://www.unieuro.it/online/Smartphone/GALAXY-A27-5G-pidSAMA275G128", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "Expert", price: 356.9, fresh: true, url: "https://www.expert.it/it/it/exp/shop/product/galaxy-a27-5g-6128gb-black/exp921466", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." }
+      ]
+    },
+    {
+      id: "redminote174g256", photo: "https://www.unieuro.it/medias/sys_master/root/h88/h2c/64410851803166/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e1306a44ce8edb6c2b8bb810372b27bb-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Smartphone/REDMI-Note-17-pidXIARN174G6256",
+      rank: 7, name: "Xiaomi Redmi Note 17 4G (6/256 GB)", brand: "Xiaomi", year: 2026, month: 8,
+      short: {"rete": "4G", "mem": "6/256 GB", "bat": "7700 mAh"},
+      specs: [["Rete", "Solo 4G, NFC"], ["Schermo", "6,83\" AMOLED 1,5K, 120 Hz"], ["Processore", "Snapdragon 6s Gen 2"], ["Memoria", "6 GB RAM, 256 GB"], ["Batteria", "7700 mAh, ricarica 45 W"], ["Fotocamera", "50 MP, selfie 16 MP"], ["Software", "HyperOS 3"]],
+      verdict: "Fascia 250 € senza 5G: schermo AMOLED, 7700 mAh e 6/256 GB a 239,90-249,99 €. Prendilo solo se il 5G non ti serve; con 5G e 6/256 la versione costa circa 285-300 €.",
+      pros: ["AMOLED 120 Hz e batteria 7700 mAh con ricarica 45 W", "6 GB di RAM e 256 GB", "239,90 € su Expert, 249 € su MediaWorld"],
+      cons: ["Niente 5G", "Processore di fascia bassa", "Stesso modello 4/128 GB costa 180 €"],
+      offers: [
+        { store: "Expert", price: 239.9, fresh: true, url: "https://www.expert.it/it/it/exp/shop/product/x/exp929126", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "MediaWorld", price: 249, fresh: true, url: "https://www.mediaworld.it/it/product/_xiaomi-redmi-note-17-6256-256-gb-black-598291.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, venduto da MediaWorld." },
+        { store: "Unieuro", price: 249.9, fresh: true, url: "https://www.unieuro.it/online/Smartphone/REDMI-Note-17-pidXIARN174G6256", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." },
+        { store: "Euronics", price: 249.99, fresh: true, url: "https://www.euronics.it/telefonia/smartphone-e-cellulari/smartphone-dual-sim/xiaomi---smartphone-redmi-note-17-6gb-256gb-black/262009523.html", note: "Pagina del prodotto, prezzo letto il 12 dicembre 2026. Colore nero, disponibile." }
+      ]
+    }
+  ];
+
+  // Foto di ogni prodotto (scripts/gallerie.py).
+  var GALLERY = {
+    motog57: [
+      "https://www.unieuro.it/medias/sys_master/root/hd1/hd1/65555182911518/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b7278c0f13c72a749c460cdcb4769a68-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h30/h25/65555072745502/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-d2784827fa97619a5c48536bb6a0da63-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he5/h8f/65555160825886/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-aabd8eab39f0e2b54f0611e1fa7bde46-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h04/h7e/65555215155230/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-28033db529e4cf577d12313e7f5bdb06-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hda/h73/65554924371998/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-17c24a84d1e78d688eb3f41c533e5cdf-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h5e/h6a/65554932760606/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-705bb17b44bcb4d0bd144ecb2a1bfc8b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h1f/h58/51736905941022/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b20afac4a440b645229b33d0a17d5de7-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h69/hc9/51736735645726/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-c255f3eebd6a177e1bb8a0e434ad8ebd-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he8/h25/51736792530974/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f9fe4daefae25c56dbd7547a761cea5f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha6/h23/51736859344926/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e7e9986245fe099c5012c6e18cf2d767-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    galaxya175g: [
+      "https://www.unieuro.it/medias/sys_master/root/h81/h07/63219103924254/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b4c236330cba2ceb4650f6781dee579b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha8/hce/63219131318302/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-5a11de130707d695ac0c37156900096c-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    realmec1005g: [
+      "https://www.unieuro.it/medias/sys_master/root/h3c/h12/65461007155230/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a6ff508761ef296de6d55ec83dbf4b26-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h5c/hdc/65460996669470/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-bc880adcee12b3479776fbfd89b68510-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h05/h0a/65460903804958/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-5a70eb724bf51ea3e7a69986ed86055e-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h52/hb2/65460809367582/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-55f70e735ff906c850a29d343071c798-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h3d/hb6/65461017640990/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-fbdf0e6567789644ac2bed8711c3eb1e-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h08/h0f/65460941553694/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-aa2523801974a41232562b769a019419-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h6c/h96/65460966719518/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a41ad7ab1574e42214be4316dc91244d-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h44/h81/65460928446494/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-61d759c0989cc1a4f7f1e2bfa1452848-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he8/h80/65460915339294/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6819fbb192b13e1e17127dd48b86e653-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h92/h19/65460908523550/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-039088861da162959ec722768ab7d3da-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h0d/h1f/65460928970782/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-951be71ba33606c568f3ebdb3cad075c-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h1f/hc9/65460981989406/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-d76dc59c3b24dafbf2c1b582066b7195-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    redminote174g: [
+      "https://www.unieuro.it/medias/sys_master/root/h09/hc9/64410979860510/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-45562ca8d688a52e193f32edde537481-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h41/h68/64410974027806/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-aee12874b661ce5bd2cb54ce42aec84d-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hce/hed/64411238236190/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a6824a2cafbcd956edec3f95bad496ca-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h70/hd1/64410853441566/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-70eabba68a0372b86ff42299a2ec21db-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h44/h95/64411232927774/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-43843fccaed2afcc3fdc779340622c55-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha5/h3b/64411092975646/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-da11c250a350f2157a9b0b91ca825f5f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h3b/h68/64410984775710/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e8d52c7397d555e0e55878c1ecf93c73-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h13/h87/64411139014686/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-16607f6611d3b8ab61f42c4353e4b563-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc6/h01/64410868776990/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-4282b1e5e2b96accca5ee0d19cd397e1-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    oppoa6x5g: [
+      "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw72455945/hi-res/262010342.jpg?sw=1000&q=90&strip=false"
+    ],
+    tclk705g: [
+      "https://www.unieuro.it/medias/sys_master/root/h19/hc5/63514656931870/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6ff8a09f6f4fd9cdbc2860aa3b282b31-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h60/hec/63514613022750/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-aa189bae32f754c94be6f395899d4563-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb1/h50/63514635763742/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e934d421f9ef9d8d46a325dcd697a942-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h69/h90/63514561544222/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6dbda4c0b06e8719d10e4d7e50cd00ab-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb5/hd9/63514584580126/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-d4a95378200d2cf47fc991f68959276a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h78/h3a/63514547257374/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ceee1966cef6208df21b6c784a88bdfb-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h42/h49/63514621870110/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-55daecbe371aa89bd4e0d8d8d5eadc03-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h5d/h49/63514594672670/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-64b6726141b9bffa1da1c2b69e814abe-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h73/h61/63514653786142/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-066fbf3f3b236127d320b29a768cead1-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h77/hac/63514685505566/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-734f4ab8e83003a900b389447739f7b3-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h0e/ha1/63514653261854/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-13d778100266438b182b18b2073e4819-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hca/hda/63514547781662/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-91105c4a23744e5fe879164be7f267be-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h65/h92/63514645790750/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-3f76b232d6ea7b201723e7cf92779475-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h9b/h43/63514589823006/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-842c714760bac29a06fc05481bffd532-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hbb/h4d/63514668007454/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7f692fb8d1e5ecaa37e21637e2ea90c0-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h60/h6b/63514642055198/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-40c7efa1a2b5dfac2efef088045c6cdd-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h58/hf2/63514585694238/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-c53473c23b9a6fd068e37a8b2cab1014-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    honor400smart: [
+      "https://www.unieuro.it/medias/sys_master/root/h13/hdb/62951721140254/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-1e9ff0464fc474a15b98d0ce32d76fde-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    nothing3alite: [
+      "https://www.euronics.it/dw/image/v2/BFPN_PRD/on/demandware.static/-/Sites-catalog_euronics_master/default/dw4f6e85a7/hi-res/262010398.jpg"
+    ],
+    galaxya275g: [
+      "https://d3s2y7lmzr67yx.cloudfront.net/IMG/EXPERT/PRODUCTS/HD/EXP925753.jpg?t=big"
+    ],
+    redminote174g256: [
+      "https://d3s2y7lmzr67yx.cloudfront.net/IMG/EXPERT/PRODUCTS/HD/EXP895861.jpg?t=big"
+    ]
+  };
+
+  // Prezzo più basso verificato per giorno (scripts/storico.py).
+  var HISTORY = {
+    motog57: [["2026-12-12", 199.00]],
+    galaxya175g: [["2026-12-12", 209.00]],
+    realmec1005g: [["2026-12-12", 188.00]],
+    redminote174g: [["2026-12-12", 179.99]],
+    oppoa6x5g: [["2026-12-12", 190.00]],
+    tclk705g: [["2026-12-12", 139.00]],
+    honor400smart: [["2026-12-12", 189.99]],
+    nothing3alite: [["2026-12-12", 199.90]],
+    galaxya275g: [["2026-12-12", 229.00]],
+    redminote174g256: [["2026-12-12", 216.90]]
+  };
+
+  // Da cambiare a ogni aggiornamento dei dati.
+  var UPDATED = "12 dicembre 2026";
+</script>
+<script src="../shared/dashboard.js"></script>
+</body>
+</html>

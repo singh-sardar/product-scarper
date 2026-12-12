@@ -1,7 +1,7 @@
-# Telefoni Android sui 200 €
+# Telefoni Android sui 200 € e sui 250 €
 
 - **Per chi:** l'utente, per sé. Telefono Android nuovo, con garanzia italiana.
-- **Cosa:** i 10 migliori **smartphone Android intorno ai 200 €** (`CONFIG.budget`), filtri "Sotto 250 €" e "Sotto 200 €". Tolleranza di pochi € oltre i 200 € (fino a ~230 €), dichiarata nel verdetto.
+- **Cosa:** i 10 migliori **smartphone Android in due fasce**: **~200 €** (`CONFIG.budget`, tolleranza fino a ~230 €) e **~250 € (230-270 €)**, aggiunta il 12/12/2026. Filtri "Sotto 270 €", "Sotto 250 €", "Sotto 200 €". La classifica mescola le due fasce (7 modelli da 200 €, 3 da 250 €: Galaxy A27 5G, Nothing Phone (3a) Lite, Redmi Note 17 4G 6/256); dichiara la fascia nel verdetto. Nella fascia 250 € cerca il miglior rapporto qualità/prezzo: 5G, NFC, aggiornamenti lunghi, batteria, schermo AMOLED, processore.
 - **Negozi:** solo **Unieuro, MediaWorld, Trony, Euronics, Expert** (`CONFIG.stores = "any"`: si mostrano i negozi che hanno l'offerta). **Amazon escluso.** Escludi i venditori esterni del marketplace MediaWorld (ID prodotto lunghi, 8-9 cifre: legali ma non venduti da MediaWorld) e le versioni brandizzate dagli operatori (TIM, Vodafone, Wind Tre).
 - **Criteri:** 1) 5G; 2) RAM/memoria (almeno 4/128 GB, meglio 8/256 GB); 3) batteria e ricarica; 4) schermo (AMOLED/120 Hz meglio dell'HD+); 5) fotocamera; 6) NFC; 7) anni di aggiornamenti; 8) modello recente. Tieni qualche 4G solo se batteria o schermo sono molto meglio dei 5G dello stesso prezzo, e dichiaralo.
 - **Colonne:** Rete, Memoria, Batteria. Nel confronto vince la batteria più grande.
