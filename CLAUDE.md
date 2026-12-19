@@ -3,6 +3,8 @@
 L'utente è italiano: rispondi in italiano. Per ogni ricerca c'è una cartella con i 10 migliori prodotti per lui,
 confrontando i prezzi di Amazon, Unieuro, MediaWorld ed Euronics.
 
+**Git:** a fine lavoro fai il commit e porta sempre le modifiche anche su `main` (richiesta dell'utente).
+
 ## Struttura
 
 - `index.html`: apre la prima ricerca. Le ricerche si cambiano dalle schede in cima a ogni pagina (elenco `CATS` in `shared/dashboard.js`).
