@@ -11,8 +11,8 @@ confrontando i prezzi di Amazon, Unieuro, MediaWorld ed Euronics.
 - `<categoria>/BRIEF.md`: per chi è la ricerca, budget, criteri di scelta, cosa controllare sui modelli. **Leggilo prima di toccare la categoria.**
 - `scripts/gallerie.py`, `scripts/storico.py`: lavorano su qualsiasi `<categoria>/index.html` passato come argomento.
 
-Categorie attive: `asciugatrici/`, `smartwatch-donna/`, `termostato/`, `telefoni-android/` (negozi: Unieuro, MediaWorld, Trony, Euronics, Expert; niente Amazon).
-Archiviate (concluse, niente job): `orologi-donna/`, `orologi/`, `deumidificatore-clima/`, `robot-lavapavimenti/`, elencate in `archivio/index.html` e in `ARCHIVED` di `shared/dashboard.js`. Per archiviare una ricerca: toglila da `CATS`, aggiungila a `ARCHIVED` e all'Archivio, elimina il suo job.
+Categorie attive: `asciugatrici/`, `smartwatch-donna/`, `termostato/`, `stampanti/` (negozi: Unieuro, MediaWorld, Euronics; niente Amazon).
+Archiviate (concluse, niente job): `orologi-donna/`, `orologi/`, `deumidificatore-clima/`, `robot-lavapavimenti/`, `telefoni-android/`, elencate in `archivio/index.html` e in `ARCHIVED` di `shared/dashboard.js`. Per archiviare una ricerca: toglila da `CATS`, aggiungila a `ARCHIVED` e all'Archivio, elimina il suo job.
 
 Formato di un prodotto in `W` (mantieni l'ordine `id, photo, photoSrc` all'inizio: lo usa `gallerie.py`;
 `id` solo lettere minuscole e cifre, senza trattini, perché diventa una chiave di `GALLERY` e `HISTORY`):

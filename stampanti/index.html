@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Top 10 stampanti a colori economiche da mantenere</title>
+<link rel="stylesheet" href="../shared/dashboard.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Top 10 stampanti a colori economiche da mantenere</h1>
+    <p>Stampanti a colori a serbatoi ricaricabili, intorno ai 200 €, scelte per stampare e copiare tanto spendendo poco d'inchiostro. Prezzi confrontati su Unieuro, MediaWorld ed Euronics, tutti con ritiro in negozio. Clicca un modello per vedere le caratteristiche e il negozio più economico.</p>
+    <p>Dati aggiornati al <strong id="updated"></strong>.</p>
+  </header>
+
+  <main id="app"></main>
+
+  <footer>
+    <p><strong>Come leggere i prezzi.</strong> I prezzi di Unieuro ed Euronics sono quelli letti il 19 dicembre 2026 direttamente sulle pagine prodotto dei negozi. Il sito di MediaWorld blocca la lettura automatica: i suoi prezzi vengono dai risultati di ricerca, sono segnati come “da verificare” e non entrano nel confronto. Cambiano spesso: controlla sempre il prezzo e la disponibilità per il ritiro nel tuo negozio prima di comprare.</p>
+    <p><strong>Perché a serbatoi.</strong> Con le stampanti a serbatoio (Epson EcoTank, Canon MegaTank, HP Smart Tank, Brother) si ricarica l'inchiostro da flaconi che costano poco e stampano migliaia di pagine. Per esempio, un flacone nero Epson 104 costa 12,99 € da Unieuro e stampa circa 4500 pagine, quindi meno di 0,3 centesimi a pagina. Le stampanti a cartucce e le laser a colori sotto i 200 € costano poco all'acquisto ma molto di più a pagina, per questo non le ho messe.</p>
+    <p><strong>Inchiostro incluso.</strong> La colonna “Inchiostro incluso” indica quante pagine in nero si stampano con l'inchiostro nella confezione, secondo il produttore o la scheda del negozio. È un valore indicativo: la resa reale dipende da cosa stampi. Dove le fonti non concordano lo scrivo, oppure metto “n.d.”.</p>
+    <p><strong>Modelli gemelli.</strong> Alcune stampanti escono con codici diversi a seconda del negozio, ma sono la stessa macchina: Epson ET-2911, ET-2914 ed ET-2915; Epson ET-2921, ET-2925 ed ET-2926; HP Smart Tank 5105, 5106 e 5107. Il codice esatto è nella nota di ogni offerta. Ho escluso i venditori esterni del marketplace di MediaWorld, perché non permettono il ritiro in negozio.</p>
+  </footer>
+</div>
+
+<script>
+  var CONFIG = {"noun": "stampanti", "one": "una stampante", "budget": 200, "filters": [250, 200, 150], "columns": [["Inchiostro incluso", "resa"], ["Funzioni", "funz"], ["Velocità", "vel"]], "best": {"key": "resa", "higher": true, "text": "più pagine in nero con l’inchiostro incluso"}, "stores": "any"};
+
+  var W = [
+    {
+      id: "epsonet2911", photo: "https://www.unieuro.it/medias/sys_master/root/h22/hfc/65444717723678/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-3de0f80484257331dc9c5f7b6c631909-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-2911-stampante-multifunzione-A4-Wi-Fi-e-AirPrint-con-serbatoi-di-inchiostro-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET2911",
+      rank: 1, name: "Epson EcoTank ET-2911 / ET-2914 / ET-2915", brand: "Epson", year: 2026,
+      short: {"resa": "3600 pag. nero (n.d. per ET-2914)", "funz": "Stampa, copia, scansione", "vel": "n.d."},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi (EcoTank)"], ["Inchiostro", "Flaconi Epson 104 (nero circa 4500 pagine, colori circa 7500 pagine)"], ["Inchiostro incluso", "Circa 3600 pagine in nero e 6500 a colori per l'ET-2911 (Epson). Per l'ET-2915 MediaWorld indica 4700 e 7500"], ["Costo ricarica", "Flacone nero 104: 12,99 € da Unieuro; confezione dei 4 colori 43,90 € da Euronics"], ["Fronte/retro", "Manuale"], ["ADF", "No"], ["Connessione", "Wi-Fi, Wi-Fi Direct, AirPrint, USB"], ["Scanner", "1200 x 2400 dpi, piano"]],
+      verdict: "La scelta più economica da comprare e da mantenere: costa 180 € sia da Unieuro sia da Euronics. I flaconi Epson 104 sono tra i più economici e si trovano ovunque. Manca il fronte/retro automatico.",
+      pros: ["180 €, sotto il budget, in due negozi", "Inchiostro molto economico (flacone nero 12,99 € per circa 4500 pagine)", "Modello nuovo (2026), compatto"],
+      cons: ["Fronte/retro solo manuale", "Niente ADF: per copiare più fogli li metti uno alla volta", "Niente display (l'ET-2921/2925 ce l'ha)"],
+      offers: [
+        { store: "Unieuro", price: 179.99, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-2911-stampante-multifunzione-A4-Wi-Fi-e-AirPrint-con-serbatoi-di-inchiostro-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET2911", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Modello ET-2911, disponibile." },
+        { store: "Euronics", price: 179.99, fresh: true, url: "https://www.euronics.it/informatica/stampanti-e-scanner/multifunzione-inkjet/epson---stampante-multifunzione-ecotank-et-2914-nero/262007091.html", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Modello ET-2914 (versione per Euronics), disponibile, ritiro in negozio." },
+        { store: "MediaWorld", price: 179, fresh: false, url: "https://www.mediaworld.it/it/product/_epson-et-2915-586722.html", note: "Modello ET-2915. Prezzo da un risultato di ricerca: il sito di MediaWorld blocca la lettura automatica, quindi è da verificare." }
+      ]
+    },
+    {
+      id: "brotherdcpt580dw", photo: "https://www.unieuro.it/medias/sys_master/root/h05/he1/49308273082398/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f5c5e448ecc0782da97a354cb16e5d76-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/DCP-T580DW-stampante-multifunzione-inkjet-a-serbatoio-A4-pidBRODCPT580DW",
+      rank: 2, name: "Brother DCP-T580DW", brand: "Brother",
+      short: {"resa": "7500 pag. nero", "funz": "Stampa, copia, scansione, fronte/retro auto", "vel": "16 ppm"},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi"], ["Inchiostro incluso", "Circa 7500 pagine in nero e 5000 a colori (Brother e scheda Unieuro)"], ["Inchiostro", "Flaconi Brother serie BT5000 per i colori; nero: codice da verificare sulla confezione"], ["Fronte/retro", "Automatico"], ["ADF", "No (scanner piano)"], ["Velocità", "16 ppm nero, 9 ppm colore (ISO); fronte/retro 7 ppm"], ["Carta", "Cassetto da 150 fogli"], ["Connessione", "Wi-Fi (anche 5 GHz), USB"], ["Uso consigliato", "Fino a 1000 pagine al mese"]],
+      verdict: "La più adatta a stampare tanto: fronte/retro automatico, 16 pagine al minuto e il nero incluso basta per circa 7500 pagine. Costa circa 20 € più del budget.",
+      pros: ["Fronte/retro automatico: dimezza i fogli", "Più inchiostro nero incluso tra le stampanti vicine al budget", "La più veloce del gruppo (16 ppm)"],
+      cons: ["220 €, sopra il budget di 200 €", "Niente ADF", "Inchiostro a colori incluso per circa 5000 pagine, meno delle Epson"],
+      offers: [
+        { store: "Unieuro", price: 219.9, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/DCP-T580DW-stampante-multifunzione-inkjet-a-serbatoio-A4-pidBRODCPT580DW", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Disponibile." },
+        { store: "Euronics", price: 230, fresh: true, url: "https://www.euronics.it/informatica/stampanti-e-scanner/multifunzione-inkjet/brother---multifunzione-dcpt580dw-nero/252007504.html", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Disponibile, ritiro in negozio." },
+        { store: "MediaWorld", price: 219, fresh: false, url: "https://www.mediaworld.it/it/product/_brother-dcp-t580dw-448934.html", note: "Prezzo da un risultato di ricerca: il sito di MediaWorld blocca la lettura automatica, quindi è da verificare." }
+      ]
+    },
+    {
+      id: "hpsmarttank5106", photo: "https://www.unieuro.it/medias/sys_master/root/h6f/hc0/50176697171998/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-1167ea510f2fe45940ac269d60093736-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/Smart-Tank-5106-Wireless-All-in-One-Colore-Stampante-Fotocopiatrice-scanner-pidHEWST5106",
+      rank: 3, name: "HP Smart Tank 5106 / 5105 / 5107", brand: "HP",
+      short: {"resa": "6000 pag. nero", "funz": "Stampa, copia, scansione", "vel": "12 ppm"},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi"], ["Inchiostro incluso", "Circa 6000 pagine in nero e 6000 a colori (HP e scheda Unieuro)"], ["Inchiostro", "Flacone nero HP 32XL (135 ml, circa 6000 pagine) e colori HP 31"], ["Fronte/retro", "Manuale"], ["ADF", "No"], ["Velocità", "12 ppm nero"], ["Connessione", "Wi-Fi, Bluetooth, USB"], ["Scanner", "1200 x 1200 dpi, piano"]],
+      verdict: "La più economica da comprare: 150 € da Unieuro, con inchiostro incluso per circa 6000 pagine in nero e 6000 a colori. Su Euronics le versioni 5105 e 5107 costano 200 €.",
+      pros: ["150 € da Unieuro, la più economica della lista", "Molto inchiostro incluso anche a colori", "Wi-Fi e Bluetooth"],
+      cons: ["Fronte/retro solo manuale", "Niente ADF", "Prezzo dei flaconi HP 31/32XL non verificato nei negozi"],
+      offers: [
+        { store: "Unieuro", price: 149.99, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/Smart-Tank-5106-Wireless-All-in-One-Colore-Stampante-Fotocopiatrice-scanner-pidHEWST5106", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Modello 5106, disponibile." },
+        { store: "Euronics", price: 200, fresh: true, url: "https://www.euronics.it/informatica/stampanti-e-scanner/multifunzione-inkjet/hp---stampante-multifunzione-smarttank-5105-bianca/242004632.html", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Modello 5105 bianco, disponibile, ritiro in negozio (anche la 5107 costa 200 €)." }
+      ]
+    },
+    {
+      id: "epsonet2921", photo: "https://www.unieuro.it/medias/sys_master/root/hbf/he0/65449327722526/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-2d663912b5009d3c36779b33d94655b4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-2921-stampante-multifunzione-A4-Wi-Fi-e-AirPrint-con-serbatoi-di-inchiostro-e-display-LCD-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET2921",
+      rank: 4, name: "Epson EcoTank ET-2921 / ET-2925 / ET-2926", brand: "Epson", year: 2026,
+      short: {"resa": "n.d.", "funz": "Stampa, copia, scansione, display", "vel": "n.d."},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi (EcoTank) con display LCD"], ["Inchiostro", "Flaconi Epson 104 (nero circa 4500 pagine, colori circa 7500 pagine)"], ["Inchiostro incluso", "n.d. (Epson dichiara “fino a 3 anni di inchiostro”)"], ["Costo ricarica", "Flacone nero 104: 12,99 € da Unieuro"], ["Fronte/retro", "Manuale"], ["ADF", "No"], ["Connessione", "Wi-Fi, Wi-Fi Direct, AirPrint, USB"]],
+      verdict: "Come l'ET-2911, ma con il display: comodo per fare copie senza computer. 200 € da Euronics, 210 € da Unieuro.",
+      pros: ["Display LCD per copie e impostazioni", "Stessi flaconi economici Epson 104", "Modello nuovo (2026)"],
+      cons: ["20 € più dell'ET-2911", "Fronte/retro manuale, niente ADF", "Resa dell'inchiostro incluso non dichiarata nelle schede"],
+      offers: [
+        { store: "Euronics", price: 199.99, fresh: true, url: "https://www.euronics.it/informatica/stampanti-e-scanner/multifunzione-inkjet/epson---stampante-multifunzione-ecotank-et-2925-nero/262007092.html", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Modello ET-2925 nero, disponibile, ritiro in negozio." },
+        { store: "Unieuro", price: 209.9, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-2921-stampante-multifunzione-A4-Wi-Fi-e-AirPrint-con-serbatoi-di-inchiostro-e-display-LCD-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET2921", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Modello ET-2921, disponibile." },
+        { store: "MediaWorld", price: 199, fresh: false, url: "https://www.mediaworld.it/it/product/_epson-et-2926-586751.html", note: "Modello ET-2926 bianco. Prezzo da un risultato di ricerca: il sito di MediaWorld blocca la lettura automatica, quindi è da verificare." }
+      ]
+    },
+    {
+      id: "hpsmarttank7006", photo: "https://www.unieuro.it/medias/sys_master/root/h34/hdb/49769901686814/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f67ab93f3758ab873bfa9fc7b65487ed-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/Smart-Tank-7006-Wireless-All-in-One-Colore-Stampante-Stampa-fronteretro-fotocopiatrice-scanner-pidHEWST7006",
+      rank: 5, name: "HP Smart Tank 7006 / 7005", brand: "HP",
+      short: {"resa": "12000 pag. nero", "funz": "Stampa, copia, scansione, fronte/retro auto", "vel": "15 ppm"},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi"], ["Inchiostro incluso", "Fino a circa 12000 pagine in nero e 8000 a colori (dato HP)"], ["Inchiostro", "Flacone nero HP 32XL (circa 6000 pagine) e colori HP 31 (circa 8000 pagine)"], ["Fronte/retro", "Automatico"], ["ADF", "No"], ["Velocità", "15 ppm nero, 9 ppm colore"], ["Carta", "Vassoio da 250 fogli"], ["Connessione", "Wi-Fi, Bluetooth, USB"]],
+      verdict: "Quella con più inchiostro incluso (circa 12000 pagine in nero) e il vassoio più grande, con fronte/retro automatico. Costa però 240 €, ben sopra il budget.",
+      pros: ["Molto inchiostro incluso: circa 12000 pagine in nero", "Fronte/retro automatico", "Vassoio da 250 fogli"],
+      cons: ["239 €, 40 € sopra il budget", "Niente ADF", "La versione 7005 di Euronics è esaurita"],
+      offers: [
+        { store: "Unieuro", price: 239, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/Smart-Tank-7006-Wireless-All-in-One-Colore-Stampante-Stampa-fronteretro-fotocopiatrice-scanner-pidHEWST7006", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Modello 7006, disponibile." },
+        { store: "Euronics", price: 225, fresh: false, url: "https://www.euronics.it/informatica/stampanti-e-scanner/multifunzione-inkjet/hp---smart-tank-7005-light-basalt/212012683.html", note: "Pagina del prodotto, letta il 19 dicembre 2026. Modello 7005: al momento non disponibile." }
+      ]
+    },
+    {
+      id: "canong3570", photo: "", photoSrc: "",
+      rank: 6, name: "Canon PIXMA G3570 MegaTank", brand: "Canon", year: 2022, month: 11,
+      short: {"resa": "6000 pag. nero", "funz": "Stampa, copia, scansione", "vel": "11 ppm"},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi (MegaTank)"], ["Inchiostro incluso", "Circa 6000 pagine in nero e 7700 a colori (Canon)"], ["Inchiostro", "Flaconi Canon GI-51 (nero 135 ml, circa 6000 pagine, sui 15 €)"], ["Fronte/retro", "Manuale"], ["ADF", "No"], ["Velocità", "Circa 11 ppm nero, 6 ppm colore"], ["Connessione", "Wi-Fi, USB"]],
+      verdict: "Molto inchiostro incluso e flaconi Canon facili da trovare, ma oggi è difficile da comprare: Euronics l'ha esaurita e il prezzo di MediaWorld è da verificare.",
+      pros: ["Circa 6000 pagine in nero e 7700 a colori incluse", "Flaconi GI-51 diffusi"],
+      cons: ["Esaurita su Euronics, non venduta da Unieuro", "Fronte/retro manuale", "Più lenta delle Epson e della Brother"],
+      offers: [
+        { store: "MediaWorld", price: 184.98, fresh: false, url: "https://www.mediaworld.it/it/product/_canon-pixma-g3570-inkjet-185701.html", note: "Prezzo da un risultato di ricerca: il sito di MediaWorld blocca la lettura automatica, quindi è da verificare." },
+        { store: "Euronics", price: 240, fresh: false, url: "https://www.euronics.it/informatica/stampanti-e-scanner/multifunzione-inkjet/canon---multifunzione-pixma-g3570-black/222013087.html", note: "Pagina del prodotto, letta il 19 dicembre 2026. Colore nero: al momento non disponibile." }
+      ]
+    },
+    {
+      id: "canong4570", photo: "", photoSrc: "",
+      rank: 7, name: "Canon PIXMA G4570 MegaTank (con ADF e fax)", brand: "Canon", year: 2022, month: 11,
+      short: {"resa": "6000 pag. nero", "funz": "Stampa, copia, scansione, fax, ADF", "vel": "11 ppm"},
+      specs: [["Tipo", "Multifunzione 4 in 1 a serbatoi (MegaTank)"], ["Inchiostro incluso", "Circa 6000 pagine in nero e 7700 a colori (Canon)"], ["Inchiostro", "Flaconi Canon GI-51"], ["Fronte/retro", "Manuale"], ["ADF", "Sì, 35 fogli (solo fronte)"], ["Velocità", "Circa 11 ppm nero, 6 ppm colore"], ["Fax", "Sì"], ["Connessione", "Wi-Fi, USB"]],
+      verdict: "L'unica della lista con l'ADF: copia fino a 35 fogli di fila senza doverli mettere uno alla volta. Su Euronics costa 189 € ma è esaurita; da tenere d'occhio se torna disponibile.",
+      pros: ["ADF da 35 fogli: comodo per copiare tante pagine", "Molto inchiostro incluso", "189 € su Euronics, sotto il budget"],
+      cons: ["Esaurita su Euronics", "Fronte/retro manuale", "Su MediaWorld solo venditori esterni del marketplace (esclusi)"],
+      offers: [
+        { store: "Euronics", price: 189, fresh: false, url: "https://www.euronics.it/informatica/stampanti-e-scanner/multifunzione-inkjet/canon---multifunzione-pixma-g4570-black/222013088.html", note: "Pagina del prodotto, letta il 19 dicembre 2026. Al momento non disponibile." }
+      ]
+    },
+    {
+      id: "epsonet2951", photo: "https://www.unieuro.it/medias/sys_master/root/hc0/h59/65449488351262/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b0b0dfd4400029cd39d09c7195f44b27-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-2951-stampante-multifunzione-A4-Wi-Fi-con-serbatoi-di-inchiostro-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET2951",
+      rank: 8, name: "Epson EcoTank ET-2951", brand: "Epson",
+      short: {"resa": "6600 pag. nero", "funz": "Stampa, copia, scansione, fronte/retro auto", "vel": "15 ppm"},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi (EcoTank)"], ["Inchiostro incluso", "Circa 6600 pagine in nero e 5500 a colori (scheda Unieuro). Il foglio dati Epson dice fino a 8500 e 6500: le fonti non concordano"], ["Fronte/retro", "Automatico"], ["ADF", "No"], ["Velocità", "15 ppm nero, 8 ppm colore (ISO)"], ["Connessione", "Wi-Fi, USB"]],
+      verdict: "L'Epson con il fronte/retro automatico, ma a 249 € costa troppo rispetto alla Brother DCP-T580DW, che fa le stesse cose per 30 € in meno.",
+      pros: ["Fronte/retro automatico", "Inchiostro Epson economico"],
+      cons: ["249 €, molto sopra il budget", "Niente ADF"],
+      offers: [
+        { store: "Unieuro", price: 248.9, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-2951-stampante-multifunzione-A4-Wi-Fi-con-serbatoi-di-inchiostro-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET2951", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Disponibile." }
+      ]
+    },
+    {
+      id: "canong650", photo: "https://www.unieuro.it/medias/sys_master/root/h8f/h06/64319465095198/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6650d6791f53af07e533f44828525ad4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/G650-MegaTank-pidCAOG650",
+      rank: 9, name: "Canon PIXMA G650 MegaTank (6 colori, foto)", brand: "Canon", year: 2021, month: 4,
+      short: {"resa": "3700 pag. nero", "funz": "Stampa, copia, scansione, foto", "vel": "3,9 ppm"},
+      specs: [["Tipo", "Multifunzione 3 in 1 a serbatoi, 6 inchiostri"], ["Inchiostro incluso", "Circa 3700 pagine in nero e 8000 a colori, o circa 3800 foto 10x15 (Canon)"], ["Inchiostro", "Flaconi Canon GI-53 (6 colori)"], ["Fronte/retro", "Manuale"], ["ADF", "No"], ["Velocità", "Circa 3,9 ppm nero e colore"], ["Connessione", "Wi-Fi, USB"]],
+      verdict: "Ottima per le foto, ma lenta (circa 4 pagine al minuto) e con meno inchiostro nero: non è la più adatta se stampi soprattutto documenti.",
+      pros: ["Foto di qualità (6 inchiostri)", "Molto inchiostro a colori incluso"],
+      cons: ["Molto lenta per i documenti", "Sopra il budget (230 €)", "Meno inchiostro nero incluso"],
+      offers: [
+        { store: "Unieuro", price: 229.9, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/G650-MegaTank-pidCAOG650", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Disponibile." },
+        { store: "MediaWorld", price: 229.99, fresh: false, url: "https://www.mediaworld.it/it/product/p-162678/canon-megatank-pixma-stampante-multifunzione-inkjet-g650-wifi", note: "Prezzo da un risultato di ricerca: il sito di MediaWorld blocca la lettura automatica, quindi è da verificare." }
+      ]
+    },
+    {
+      id: "epsonet1910", photo: "https://www.unieuro.it/medias/sys_master/root/he4/h92/65452398411806/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-d2025194ec2b9d80a631bc3b15ce0f2e-preview-sgmConversionBaseFormat-sgmProductFormat.jpg", photoSrc: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-1910-stampante-A4-Wi-Fi-e-AirPrint-con-serbatoi-di-inchiostro-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET1910",
+      rank: 10, name: "Epson EcoTank ET-1910 (solo stampa)", brand: "Epson", year: 2026,
+      short: {"resa": "n.d.", "funz": "Solo stampa", "vel": "n.d."},
+      specs: [["Tipo", "Stampante a serbatoi (EcoTank), senza scanner"], ["Inchiostro", "Flaconi Epson (serie non verificata)"], ["Inchiostro incluso", "n.d. (Epson dichiara “fino a 3 anni di inchiostro”)"], ["Fronte/retro", "No"], ["ADF", "No"], ["Connessione", "Wi-Fi, AirPrint"]],
+      verdict: "Solo se non ti servono scanner e fotocopie: è la EcoTank più economica (149 €), ma non copia.",
+      pros: ["149 €", "Inchiostro a basso costo per pagina", "Modello nuovo (2026)"],
+      cons: ["Niente scanner, quindi niente fotocopie", "Niente fronte/retro"],
+      offers: [
+        { store: "Unieuro", price: 149, fresh: true, url: "https://www.unieuro.it/online/Multifunzione-Inkjet/EcoTank-ET-1910-stampante-A4-Wi-Fi-e-AirPrint-con-serbatoi-di-inchiostro-fino-a-3-anni-di-inchiostro-inclusi-pidEPSET1910", note: "Pagina del prodotto, prezzo letto il 19 dicembre 2026. Disponibile." }
+      ]
+    }
+  ];
+
+  // Galleria foto (scripts/gallerie.py).
+  var GALLERY = {
+    epsonet2911: [
+      "https://www.unieuro.it/medias/sys_master/root/h22/hfc/65444717723678/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-3de0f80484257331dc9c5f7b6c631909-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hbe/hd8/65444718313502/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-5feacc292d5dd2f6d299da0baf2f9e17-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hcf/he5/65444718837790/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-685d9dc725a8fd02ce35f8fe8ff85ef2-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h17/ha2/65446708183070/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-1fbbcb70bf7c7f4af80564c475231fc0-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h4e/h61/65451453644830/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-53f6b3efb9403101d59e3c4889a81b55-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h58/h38/65453605453854/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f91a18d714fba200041b87878a28a251-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h91/hec/65453412319262/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-bb9e2a43f934e99d6a0fc7eaca1cbcfa-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h58/h52/65450840883230/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-5906206e2fa28160bb3953106f5ecfa8-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h48/hc7/65453331382302/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-29533c7014f91a78408035ca7cf8dec2-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc1/hb0/65452991578142/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-328ccf15f0f7445b918b192bc59be14b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hfe/ha3/65449364422686/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-946aeebd832aff01ccf87cb15a2508df-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    brotherdcpt580dw: [
+      "https://www.unieuro.it/medias/sys_master/root/h05/he1/49308273082398/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f5c5e448ecc0782da97a354cb16e5d76-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb9/h48/49308272558110/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a539d5c273bd51c6eb8dbd444feddeb3-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he5/h12/63982758527006/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-197822c7a0cb8a6dd22d2aff51c39672-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h82/hed/49308254404638/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8c5040ec09ad42700401c15218ea0042-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h92/h32/63982710226974/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ec582ffe3a4d35f9713a4a288175af4b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb5/ha8/49469667508254/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b800ae1036afe0a5dc851e2033c0dd83-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h0c/hd1/63982382907422/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b2c8e6110952f2c291d973035088e8f4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hbe/h27/50812903555102/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-fad0ed87101f4fbb2e02409488a885ec-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h0c/h67/63982969258014/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-808c5e504198ade44bc9aa3e4680fcb9-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h4d/h36/63983087616030/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-02a2c60ff5ad371ee015bb025a04a1e5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h9a/h9c/63982397521950/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-be4573058f4645aaa8ee7451e55e54aa-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    hpsmarttank5106: [
+      "https://www.unieuro.it/medias/sys_master/root/h6f/hc0/50176697171998/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-1167ea510f2fe45940ac269d60093736-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hf8/h95/49639675232286/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-9315a36eb59729795a55c553ed285fa1-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h71/h2b/49639831109662/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-30acc0b0ce53a89da4312e6af1104257-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h3f/hda/65550069530654/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7ca76bc838a917902a60812bf91eb4af-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h37/h93/44474547077150/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-2fb5aafe3abc35bced222a82e592f540-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h61/h9f/65550123073566/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-85d921392398a30c381551f3ab51b6f5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h1a/h3c/65460633010206/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-dcb6eff471a882d6d6ed586af20158bc-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hd3/he8/65840654811166/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-842fed1c686ff4ccdb6515f94c24673f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h4d/h1b/65773889257502/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-32d26693cd6b42451418aa2b531983ad-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h89/hf1/65822469586974/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e2ace1d00f21530d09d46053e09fa7f5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb5/h5a/65840369074206/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-cc076e06fb82d684c9a210eafc16a649-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb2/h83/65550006681630/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-84a573a4945d11e4330455d5827c49a6-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h35/h7c/65840368549918/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-99202fe1dd948996cfbc2541915b325b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h92/h22/65840687185950/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-cc179ca1a84fafb78ae39f43977904a9-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h8e/h79/65787324071966/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b88aef526efc9de227076c5a4caeffa1-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h43/hfd/65822419714078/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8c69826fddfb757a7e5b44d7a4cb678a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h25/h38/65840656384030/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-3409495c8a04501a92ac2dc60c20e2f2-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h05/h2d/65822518149150/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-70f60313a3f1a136669585fbe5bbc861-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h71/h90/65550057275422/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f9f99df4f5cc69c823eb2f1483d6d516-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h0e/h6e/65550016643102/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ba759cee9181c611db8206e3b79d97cf-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h52/he4/65550160625694/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-9498f3fe299534532bdff1434e993562-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hd8/haa/65549997178910/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-80010477d940170ec7d71bd94bb0fadc-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hf9/h56/65550059962398/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-4e8f4afb1a7087d2d7f1851106a56fb6-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc7/h40/65550090043422/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-c4a3ec1cb12c3c8c5aace6d8ca886854-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h2f/h88/49959210319902/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ca17d513b885815b61b21bb7f9d559cb-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h9b/h44/49959218380830/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-d358bcb6b28286272c26b01cbd985a2a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he1/hd0/49959217856542/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8fac25430ec80d0d5d50ff3736771367-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hf7/hf3/49959292862494/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-41495e391b1300e2ed9ef0a09658ebcf-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h8a/hd0/49409754562590/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-10e523fe6dd837295e7c928e04fe5e65-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha8/h84/48906996449310/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-5adb4b65e62c75297eccef284e998445-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hfb/hf0/51415742775326/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-1603fd18670602879a5d64cc46c92d51-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h18/h69/51415595352094/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-feee3d8ef8d201da10aba8e64341445c-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h82/haa/44608263979038/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6e7c4e5ea168a12a62583912bf02b71a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hf1/h71/44474564509726/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-cdfef4b78eab0cc850f19327ff7b12fc-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h4e/h02/44378977009694/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8f1193ef8a5d06888b75f04c671a1361-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    epsonet2921: [
+      "https://www.unieuro.it/medias/sys_master/root/hbf/he0/65449327722526/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-2d663912b5009d3c36779b33d94655b4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h5f/hc1/65449562865694/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-c51c868a43df0983fd6fe957302821b3-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hd7/h6f/65454483767326/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-06eccce19289ba7b753b99d631693161-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha1/hc2/65450680844318/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7b102815894e0384e479bc057a7ce026-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha3/h77/65448429748254/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e30befca9eb88f3b8dc2de7690539d76-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h1d/h23/65448527396894/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f090af47f0ecd6e7be7d09a3003017f2-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hd2/h3f/65453003636766/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7d11a3b4c95b17b96dad92cf5f4bea0d-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h83/h81/65447967195166/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-70a787c5f62e013896ade3b6f8c37c02-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hd7/h1c/65453092962334/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-03dca2e84e1bd184460c49143ae331bc-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h9e/h31/65448739209246/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ffbe1bb77a6321ce16d24ff2d6eb7d24-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h4c/he4/65454674083870/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b0a74228db61e2e6a2007e0a5094d5eb-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc7/h8b/65450666688542/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-43447d2e224a61a86bee75c7a84e037d-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h11/h72/65448863268894/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6bd56986d05916c5f06e4b6ab1d2b1be-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    hpsmarttank7006: [
+      "https://www.unieuro.it/medias/sys_master/root/h34/hdb/49769901686814/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f67ab93f3758ab873bfa9fc7b65487ed-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hb4/hbd/65568596164638/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-88e9f203a622a6f1a4d89d8b4df344f5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h03/hd6/49770029416478/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-3acaccbe2d91950e3798257ac4b3563c-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h0e/h5d/65453228949534/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-bd1c41f6815e169ac59aebb250a9d364-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h78/h55/65454384676894/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-46b71933ce691f3d25e872661edf2638-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hf5/h5c/65550417068062/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-11288be4f9463eed68404788647ff9b9-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he4/hee/65864248950814/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-217998528bb8421eb1c0a1f43b6dd390-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h18/h89/65864494252062/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-39d07c44873d57dbac4c5c3d9fd8a310-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hf2/h0e/65840743088158/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b01e061bdeee2dc7937ac1ae9ad5ad57-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/haf/h37/65864262058014/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-512d92c81aa1115ea3d55204befcd7f5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h78/hc0/65864457289758/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a2279b8fa71bf18afc3b3695f6952f72-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he1/h3c/65864500150302/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-2b2573129238f576ed911c6a099865c4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hdc/hf8/65864448901150/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-97bd3563635817b047ed75934e4b9460-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h72/hac/65864483569694/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-95de30750aa0660f11e69d2f11c43623-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h13/h19/65864411611166/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-0e8fe7f731fde021cbd8e956001bacc5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha3/hc4/65864402632734/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-eea6e2501f1ee17b31c20cfe1482f381-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha9/h32/65550419165214/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-fb4bf40fa84d304e34be8c7e786bcb58-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hfe/hde/65550373814302/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-680d284c07fdae4c7d0520ec61350769-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h6c/h20/65840749903902/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-126aefb8ff48aa039f1bd6de84f5630c-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h6e/he0/65864418426910/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a46f96648796a62b1613f29309987afb-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h98/had/65864459386910/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-bf7ba7ae067d54084817201c1f65244f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h04/h1d/65864484618270/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-364a6c086ce1b344bf8bf5d8879333fc-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hca/h58/65840598712350/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-18dff914ba3137006e345a8ed5e53dca-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h24/h3e/65840743612446/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-70183bb95319e6626c064c77d1673543-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h24/hce/48984138874910/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-c0e3ee83db906e9fbba41a8f5cee8a3a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc0/h90/48983979851806/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-99f48c7e32c73d95d1a79ffb14ae9a35-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h56/h19/48984005804062/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7cb480ffc1e6a907db986ba18402839f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h51/h7d/48984015241246/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-016b267f53a1d1947a06e49d621a80c3-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hba/h8b/49059441115166/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e1edc057a5c2900a176f7d2145cee20a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hfb/h02/48983987912734/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-02deb0dc2cd9eb8d2913cc55701fe9e1-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h9d/h05/50646893035550/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-c997057486b59c3b1fc73481a56c0d7b-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc9/h2c/51423797739550/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-4583c9d64de2e13ec5f9db2d3c29f608-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hf0/h2b/51423769591838/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b80ed55ee2db0ee414c910c5c42ec92d-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha0/h83/45394366431262/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a21fa2a1609c38b554b64acc728e0429-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/haa/h57/45388346654750/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-f949fc0708be32ab021c3a0830f644f0-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h1c/h56/45018049085470/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e4f4fd9e21ec91eeb1965c56742e6b46-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he5/h81/44950243311646/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ada83451da4e6716825c1462a852a763-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h6f/he5/35154258755614/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ba8bb4a338730bacf5bc5b769b9e0869-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hdb/hf5/35154262032414/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8e1f9db29c3dd34839340ac78e56e556-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    epsonet2951: [
+      "https://www.unieuro.it/medias/sys_master/root/hc0/h59/65449488351262/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b0b0dfd4400029cd39d09c7195f44b27-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h59/h76/65679036645406/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-08aeaf1556cf86c2d889860964238646-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha4/h96/65679079243806/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-09874f7838b8773158a05096f62ea3b9-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h13/hd4/65679053488158/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b46c841ce4fd0fcf77b61620af8d6916-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha4/hf7/65679143600158/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-afa26d45f4c7867c75d8061afedc7815-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hee/h40/65679075049502/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ed6200a62c8cba9e14edfeac811e4fbd-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h7a/h33/65679031402526/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-632e32352cbff5d770e182f811a4a2f6-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h1f/h01/65679044050974/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-3d04ca864998a4737acdf21e2a06a465-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha9/h85/65678991294494/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ea5ded1ce67deee2135504870639afe3-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hcc/h5f/65678920712222/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-484acfc94a2c3d029d34402a58b170f4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/he0/hdb/65679070330910/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-5c6c58813362a2d5aeeb944092c5b5b5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hca/hf9/65679138357278/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-21faa02cd066c1ca4e33b814e5916809-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha9/h3c/65678978121758/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-aab12953575cf862cd15060274e9bb95-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h00/h6b/65679067709470/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e17885a82d1c80bcff3a726f3e5f9130-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h98/h6b/65679070855198/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8a507c77ea8b18b4577b36d1a136541a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h73/h4c/65679089270814/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-5ab1f4cf923fcd31ded8962d04e3eb51-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc6/h01/65678976548894/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ca1f66b64e925bfdaada9bb4392e689c-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hfd/h35/65679082979358/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-c5098bff6ad65cccdd50a7f4583895b4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h6f/h37/65679132065822/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-79ebf7c0ff64ae8302598eb1eb729798-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h04/h78/65678977597470/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-66537d2af57c3d957280fbca8f8f49f3-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    canong650: [
+      "https://www.unieuro.it/medias/sys_master/root/h8f/h06/64319465095198/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-6650d6791f53af07e533f44828525ad4-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h39/hd1/49598304190494/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a5e3ea846535e39356697a6d9fb672ee-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h79/he3/49598195728414/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-0fc8a8b47a44abc23e1c52530b154d04-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h7a/h87/49598274568222/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-a906d08285b4737beb2f06292342ded9-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha8/h17/49598204575774/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-37589822e8b7cb7011ed699f5a14021f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/ha5/hf3/49598314741790/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-51099a46e0f8b90b5b562e64cc945aff-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h02/ha6/49598242586654/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-230e9c2edd4b2d7a5d9a0bbff34eadf1-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ],
+    epsonet1910: [
+      "https://www.unieuro.it/medias/sys_master/root/he4/h92/65452398411806/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-d2025194ec2b9d80a631bc3b15ce0f2e-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h3e/h1d/65448650997790/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-4e74fb4c7edee30c57f180662b66c154-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h88/h13/65447965622302/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-8bbe97af704132ba239a68e42643819f-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h5d/hbf/65450629988382/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-23038b75a6f690e5a0c2ca5dd74fc249-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/haf/h6d/65450132439070/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-af8c570d62d324454eb46f079e36832c-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h74/he2/65449617457182/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-463a4fc81e3a5266643599b92a2cf0ef-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hca/h78/65448623669278/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-7ef86b694c7bd989dd1b5ec88ba3a08a-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc3/hb2/65453893746718/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-e541a379678c7a6f24863b4335322c93-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hc6/hc5/65449696165918/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-64ba424a1b63f334dc29e4d9c5d0f681-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h1b/h8a/65448789082142/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-0f2bfa285a00bcec079d602fb15f4eb3-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h7d/hb2/65447964508190/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-1d12dd96a9cc91eaf63d699820252c38-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/h40/ha3/65450959044638/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-b7dd8c5b7b5889ad8fb7f67bd68d7c02-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/hfb/hfe/65449961193502/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-ef128c334af9a8bd1b2ff4e1f49864e5-preview-sgmConversionBaseFormat-sgmProductFormat.jpg",
+      "https://www.unieuro.it/medias/sys_master/root/haa/h9c/65448366964766/-api-rest-00ed29448a7522f610cac04d7b9ea7e0-assets-49c36feac091e885da78190a6ea6d57e-preview-sgmConversionBaseFormat-sgmProductFormat.jpg"
+    ]
+  };
+
+  // Prezzo più basso verificato per giorno (scripts/storico.py).
+  var HISTORY = {
+    epsonet2911: [["2026-12-19", 179.99]],
+    brotherdcpt580dw: [["2026-12-19", 219.90]],
+    hpsmarttank5106: [["2026-12-19", 149.99]],
+    epsonet2921: [["2026-12-19", 199.99]],
+    hpsmarttank7006: [["2026-12-19", 239.00]],
+    canong3570: [],
+    canong4570: [],
+    epsonet2951: [["2026-12-19", 248.90]],
+    canong650: [["2026-12-19", 229.90]],
+    epsonet1910: [["2026-12-19", 149.00]]
+  };
+
+  // Da cambiare a ogni aggiornamento dei dati.
+  var UPDATED = "19 dicembre 2026";
+</script>
+<script src="../shared/dashboard.js"></script>
+</body>
+</html>
